@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+Debug/
+Release/
+*.log
+*.exe
+*.dll
+*.o
+*.obj
+.env
+.env.*
+.vscode/
+.metadata/
+*.vdi
+*.vbox
+Snapshots/
